@@ -1,13 +1,19 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
   "schema": 1,
   "name": "wood-hickory",
   "title": "Hickory wood",
   "description": "Pale, straight-grained hickory and matching end grain, for Blender and Cycles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/wood-hickory",
+  "tags": [
+    "hickory",
+    "timber",
+    "wood"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
   "blender": {
     "tested": "5.3"
   },
